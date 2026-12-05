@@ -1,0 +1,25 @@
+{
+  "name": "@drip/analytics-sdk",
+  "version": "0.1.0",
+  "description": "Zero-dependency multi-tenant web analytics SDK for Drip products",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./mpa": {
+      "types": "./dist/adapters/mpa.d.ts",
+      "import": "./dist/adapters/mpa.js"
+    },
+    "./vue-router": {
+      "types": "./dist/adapters/vue-router.d.ts",
+      "import": "./dist/adapters/vue-router.js"
+    }
+  },
+  "files": [
+    "dist"
+  ]
+}
